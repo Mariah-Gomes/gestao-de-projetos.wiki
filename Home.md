@@ -7,8 +7,8 @@ Colocar problema
 > Escrevemos esse projeto juntos durante as aulas
 
 ## 📚 Conteúdo da Wiki
-- [1. Descrição do Problema](./1.-Descrição-do-Problema)
-- [2. Diagrama de Casos de Uso](./2.-Diagrama-de-Casos-de-Uso)
+- [1. Descrição do Projeto](./1.-Descrição-do-Projeto)
+- [2. Histórias de Usuários](./2.-Histórias-de-Usuários)
 
 ## 👥 Equipe
 - [**Iago Rosa**](https://github.com/iagorosa28)
