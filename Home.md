@@ -11,6 +11,9 @@ O desenvolvimento de projetos de software é motivado pela necessidade de transf
 - [2. Histórias de Usuários](./2.-Histórias-de-Usuários)
 
 ## 👥 Equipe
+- [**Arthur Soares Sousa**](https://github.com/ArthurSousa1)
+- [**Danilo Miranda**](https://github.com/daniloDDM)
+- [**Gabriel Balbine**](https://github.com/GabrielBalbine)
 - [**Iago Rosa**](https://github.com/iagorosa28)
 - [**Mariah Gomes**](https://github.com/Mariah-Gomes)
 
