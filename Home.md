@@ -18,7 +18,8 @@ O desenvolvimento de projetos de software é motivado pela necessidade de transf
 - [**Mariah Gomes**](https://github.com/Mariah-Gomes)
 
 ## 🔗 Links 
-- [📋 Acompanhe nosso Trello](https://trello.com/invite/b/68a9d35bb44a50159604f4cb/ATTI749c46a6717646c878722ca09e39efba8D41A2FF/gestao-de-projeto)
+- [📋 Andamento geral do projeto](https://trello.com/invite/b/68a9d35bb44a50159604f4cb/ATTI749c46a6717646c878722ca09e39efba8D41A2FF/gestao-de-projeto)
+- [📋 Andamento da sprint atual](https://trello.com/b/ISkKzKwf/kanban-gestao-de-projeto)
 - [📄 Template Lean Canvas (Word)](../blob/main/docs/Template%20Lean%20Canvas.doc?raw=true)  
 - [📄 Template Elevator Pitch (Word)](../blob/main/docs/Template%20Elevator%20Pitch.doc?raw=true)  
 - [📊 Planejamento Geral (Excel)](../blob/main/docs/planejamentoGeral.xlsx?raw=true)  
